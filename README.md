@@ -42,6 +42,8 @@ Esta plantilla es solo el frontend — a propósito, así sirve sin importar qu�
 
 La idea pedagógica (ver el detalle completo en `portafolio_muestra_agosto2026`): el mismo contenido que hoy vive en `js/data.js` pasa a vivir en una tabla de base de datos, y es tu backend el que genera el HTML en el servidor en vez de JavaScript en el navegador.
 
+> ⚠️ **En cuanto agregues un backend, agrega también tu propio `.gitignore` para las credenciales.** Ni `portafolio_conexionBD_java` ni `portafolio_conexionBD_php` suben su archivo de configuración real (`config.properties` / `config.php`) — solo un `config.*.example` sin datos reales, con el archivo real listado en `.gitignore` desde el principio. Copia ese mismo patrón apenas crees tu archivo de conexión a la base de datos: **nunca subas tu usuario/contraseña de MySQL a GitHub**, ni siquiera a un repo privado.
+
 ## Checklist antes de entregar
 
 - [ ] Contenido real definido en `js/data.js` (nada de "Nombre del Proyecto 1")
@@ -51,6 +53,7 @@ La idea pedagógica (ver el detalle completo en `portafolio_muestra_agosto2026`)
 - [ ] Formularios probados: validación con datos correctos e incorrectos
 - [ ] Sitio probado en el navegador (desktop y celular — usa las devtools)
 - [ ] Publicado en Netlify o GitHub Pages, con el link funcionando
+- [ ] Si agregaste backend: tu archivo de configuración real está en `.gitignore` y **nunca se commiteó** (revisa con `git log --all -- ruta/a/tu/config`)
 
 ## Stack
 
